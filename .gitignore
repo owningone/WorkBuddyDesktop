@@ -1,0 +1,8 @@
+# 运行时配置含明文密码，绝不提交
+deploy/config.env
+# 运行产物：日志、dbus.env 等
+runtime/
+*.log
+__pycache__/
+*.pyc
+dbus.env
